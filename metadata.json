@@ -1,0 +1,6 @@
+{
+  "name": "FitNova AI",
+  "description": "Premium AI-powered fitness coach and tracker with a modern dark UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

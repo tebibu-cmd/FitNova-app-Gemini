@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dumbbell Bar (centered stacked, coordinates fit strictly in 66dp zone which is roughly center 21 to 87) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,54 L76,54"
+        android:strokeColor="#26FF4B"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+
+    <!-- Dumbbell left plate block 1 -->
+    <path
+        android:fillColor="#26FF4B"
+        android:pathData="M26,38 H32 V70 H26 Z" />
+
+    <!-- Dumbbell left plate block 2 (smaller outer plate) -->
+    <path
+        android:fillColor="#26FF4B"
+        android:pathData="M20,44 H24 V64 H20 Z" />
+
+    <!-- Dumbbell right plate block 1 -->
+    <path
+        android:fillColor="#26FF4B"
+        android:pathData="M76,38 H82 V70 H76 Z" />
+
+    <!-- Dumbbell right plate block 2 (smaller outer plate) -->
+    <path
+        android:fillColor="#26FF4B"
+        android:pathData="M84,44 H88 V64 H84 Z" />
+
+    <!-- Center high performance lightning bolt representing Coach AI acceleration -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,28 L42,50 H55 L49,74 L71,46 H54 Z"
+        android:strokeColor="#08080A"
+        android:strokeWidth="1.5" />
+</vector>
